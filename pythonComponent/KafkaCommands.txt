@@ -1,0 +1,13 @@
+D:\kafka_2.12-2.4.1\kafka_2.12-2.4.1\bin\windows>kafka-console-consumer.bat --bootstrap-server localhost:9092 --topic feed-topic --from-beginning
+Start kafka consumer
+
+D:\kafka_2.12-2.4.1\kafka_2.12-2.4.1\bin\windows> kafka-console-producer.bat --broker-list localhost:9092 --topic feed-topic
+Start kafka producer
+
+
+ZooKeeper start
+D:\kafka_2.12-2.4.1\kafka_2.12-2.4.1\bin\windows>zookeeper-server-start.bat ..\..\config\zookeeper.properties
+
+
+kafka server start
+D:\kafka_2.12-2.4.1\kafka_2.12-2.4.1\bin\windows>kafka-server-start.bat ..\..\config\server.properties
